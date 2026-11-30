@@ -1,0 +1,17 @@
+{
+  "name": "pdklooper-tooling",
+  "version": "0.1.0",
+  "author": "pdklooper",
+  "summary": "Puppet 9 ready lint and RSpec tooling",
+  "license": "Apache-2.0",
+  "source": "",
+  "dependencies": [],
+  "requirements": [
+    {
+      "name": "puppet",
+      "version_requirement": ">= 9.0.0 < 10.0.0"
+    }
+  ],
+  "pdk-version": "4.0.1",
+  "template-url": "pdk-default#4.0.1"
+}
